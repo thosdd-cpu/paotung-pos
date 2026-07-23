@@ -82,7 +82,7 @@ export default function LoginPage() {
                 <input
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="ชื่อที่แอดมินตั้งให้"
+                  placeholder="ชื่อพนักงาน"
                   required
                   style={inputStyle}
                 />
@@ -124,11 +124,6 @@ export default function LoginPage() {
             </button>
           </form>
 
-          {tab === "staff" && (
-            <p style={{ fontSize: 12, color: "#888780", marginTop: 14, textAlign: "center" }}>
-              บัญชีพนักงานตั้งค่าโดยแอดมินเท่านั้น
-            </p>
-          )}
         </div>
       </div>
     </div>
